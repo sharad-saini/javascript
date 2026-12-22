@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FSD MT-2
 
 ## Experiment 10
@@ -25,3 +26,6 @@ node server.js
 | GET | /students/:id | Find Student |
 | PUT | /students/:id | Update Student |
 | DELETE | /students/:id | Delete Student |
+=======
+# javascript
+>>>>>>> 89847720d756cb063bfaf29f2baaa475e320554b
